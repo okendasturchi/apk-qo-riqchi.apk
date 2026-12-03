@@ -1,11 +1,17 @@
-<div align="center">
+# APK QO‘RIQCHI
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**APK QO‘RIQCHI** — Android qurilmalari uchun offline-first, maxfiylikni birinchi o‘ringa qo‘yadigan APK fayllar, o‘rnatilgan ilovalar, ruxsatlar va qurilma xavfsizligi tahlilchisi.
 
-  <h1>Built with AI Studio</h2>
+## Asosiy Imkoniyatlar
+- **Tactical Security Cockpit**: Real telemetriya asosida 0–100 xavfsizlik balli va tezkor tahlil.
+- **APK va Papka Skaneri (SAF)**: Storage Access Framework orqali `.apk` fayl formati, SHA-256 xeshi, imzo sertifikati, manifest, SDK versiyalari va ruxsatlar tahlili.
+- **O‘rnatilgan Ilovalar va Ruxsatlar Tahlilchisi**: Play-safe `<queries>` orqali launcher ilovalar ro‘yxati, qidiruv/filtr/saralash va 11 toifa bo‘yicha ruxsatlar auditi.
+- **Dalillarga Asoslangan Risk Engine**: Har bir natija (`SAFE`, `SUSPICIOUS`, `MALICIOUS`, `UNKNOWN`) texnik dalillar bilan tushuntiriladi.
+- **3 Til va 2 Mavzu**: O‘zbekcha (default), Русский, English; Dark Mode (asosiy) va Light Mode.
+- **100% Lokal Baza**: Room (SQLite) va DataStore — internet va akkaunt talab qilinmaydi.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Ma’lum Cheklovlar (Android Platform)
+- Google Play siyosatiga muvofiq `QUERY_ALL_PACKAGES` ishlatilmaydi; faqat ishga tushiriladigan (launcher) ilovalar ko‘rinadi.
+- `SAFE` natijasi yoki mahalliy tahdid bazasida topilmaslik mutlaq xavfsizlik kafolati emas.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+Hujjatlar `docs/` katalogida joylashgan (`PRD.md`, `ARCHITECTURE.md`, `DESIGN_SYSTEM.md`, `UX_SPEC.md`, `SECURITY_SPEC.md`, `TEST_PLAN.md`, `RELEASE_CHECKLIST.md`).

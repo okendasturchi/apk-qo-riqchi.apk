@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "releasedAt": "2026-12-03",
+  "description": "Local offline threat ruleset and reference signatures for APK Qo'riqchi",
+  "rules": [
+    {
+      "id": "RULE_KNOWN_HASH",
+      "title": "Known Malicious Hash Match",
+      "weight": 90,
+      "severity": "CRITICAL",
+      "description": "Matches an entry in the local verified threat SHA-256 signature database."
+    },
+    {
+      "id": "RULE_UNSIGNED_APK",
+      "title": "Missing or Unverified APK Signature",
+      "weight": 35,
+      "severity": "HIGH",
+      "description": "Package lacks a valid v1/v2/v3 signing certificate."
+    },
+    {
+      "id": "RULE_DEBUG_CERT",
+      "title": "Debug Signing Certificate",
+      "weight": 25,
+      "severity": "MEDIUM",
+      "description": "Signed with a generic Android Debug certificate rather than a release key."
+    },
+    {
+      "id": "RULE_SMS_OVERLAY_COMBO",
+      "title": "SMS + Overlay / Installer Combo",
+      "weight": 40,
+      "severity": "HIGH",
+      "description": "Combines SMS/Accessibility access with overlay or package install capability."
+    },
+    {
+      "id": "RULE_LOW_TARGET_SDK",
+      "title": "Outdated Target SDK (< 26)",
+      "weight": 15,
+      "severity": "MEDIUM",
+      "description": "Targets an older Android SDK that bypasses modern runtime permission controls."
+    },
+    {
+      "id": "RULE_DEBUGGABLE_FLAG",
+      "title": "Debuggable Application Flag",
+      "weight": 20,
+      "severity": "MEDIUM",
+      "description": "Manifest sets android:debuggable=true, increasing tampering risk."
+    }
+  ],
+  "testThreatHashes": [
+    {
+      "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+      "family": "EICAR-Standard-Anti-Virus-Test-Signature",
+      "severity": "CRITICAL"
+    }
+  ]
+}

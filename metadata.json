@@ -1,0 +1,6 @@
+{
+  "name": "APK Qo‘riqchi",
+  "description": "Offline-first Android APK, installed app, permission, and device security analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

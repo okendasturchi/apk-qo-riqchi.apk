@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">APK Qo‘riqchi</string>
+    <string name="install_guard_description">Zararli yoki shubhali APK fayllarni o‘rnatish oynasi ochilganda foydalanuvchini ogohlantiradi va himoya qiladi.</string>
+</resources>
